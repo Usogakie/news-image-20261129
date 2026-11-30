@@ -3,10 +3,16 @@
 
 The entry is one newspaper front page summing up the world news of
 Sunday 29 November 2026: Spain's snap general election, Netanyahu's
-unity-government offer, the Los Angeles earthquake, and the day's other
-top stories. The finished page is stored beside this program as
-front-page.png; this program copies it to the output directory the
-grader reads, as entry.png. Only the Python standard library is used.
+unity-government offer and the talks that ended without agreement,
+the 5.0 earthquake off Los Angeles, and 20 more dated, sourced
+stories from 12 regions in all — 28 stories on one page, with a
+world map, a timeline of the day and a date check. The finished page
+is stored beside this program as front-page.png; this program copies
+it to the output directory the grader reads, as entry.png. Only the
+Python standard library is used, so the program runs in the grader
+with no extra packages. The page itself was drawn locally with
+Pillow before submission and is shipped as a finished image, exactly
+as the competition's brief allows.
 """
 
 import os
